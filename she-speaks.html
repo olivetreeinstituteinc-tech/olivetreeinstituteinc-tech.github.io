@@ -114,6 +114,15 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 .fac-feature .fac-org{color:var(--olive);font-weight:700;margin-bottom:20px}
 .fac-feature .fac-bio{max-width:680px;margin-left:auto;margin-right:auto}
 .fac-feature .fac-bio + .fac-bio{margin-top:14px}
+.fac-photo{display:block;width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0 auto 18px}
+.fac-feature .fac-photo{width:150px;height:150px;margin-bottom:22px}
+.fac-mc{display:flex;align-items:center;gap:44px;border:1px solid var(--fac-border);border-top:none;padding:44px 48px;background:var(--fac-bg);text-align:left}
+.mc-photo{width:210px;height:210px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.mc-body{flex:1}
+.mc-tag{display:inline-block;background:transparent;color:var(--olive);border:1px solid var(--olive-light);font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:2px;margin-bottom:14px}
+.fac-mc .fac-name{font-size:26px;margin-bottom:6px}
+.fac-mc .fac-org{color:var(--olive-light);font-weight:700;margin-bottom:18px}
+.fac-mc .fac-bio + .fac-bio{margin-top:14px}
 .with-strip{display:flex;align-items:center;gap:32px;padding:32px 40px;border:1px solid var(--fac-border);border-top:none;background:var(--white)}
 .with-photo{width:110px;flex-shrink:0;border-radius:3px}
 .with-label{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--taupe);margin-bottom:8px}
@@ -180,6 +189,8 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
   .program-section{padding:60px 24px}
   .facilitators-section{padding:60px 24px}
   .fac-feature{padding:32px 24px}
+  .fac-mc{flex-direction:column;text-align:center;gap:24px;padding:32px 24px}
+  .mc-photo{width:180px;height:180px}
   .faq-section{padding:60px 24px}
   .faq-item summary{font-size:17px}
   .faq-item p{padding-right:0}
@@ -226,7 +237,7 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
     </div>
     <div class="flyer-text">
       <h2>A day built for the woman who forgot how to take up space.</h2>
-      <p>She Speaks is an intimate full-day gathering for 35 Muslim women in Oakville, featuring a session with Dr. Farah Islam, PhD. Lunch and refreshments are included, along with a luxury bracelet-making station and a raffle for a facial gift certificate. Seats are limited.</p>
+      <p>She Speaks is an intimate full-day gathering for 35 Muslim women in Oakville, hosted by Amira Hassan and featuring a session with Dr. Farah Islam, PhD. Lunch and refreshments are included, along with a luxury bracelet-making station and a raffle for a facial gift certificate. Seats are limited.</p>
       <div class="price-block">
         <div class="price-item featured">
           <p class="price-label">Ticket</p>
@@ -342,29 +353,43 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
     <div class="fac-grid">
       <div class="fac-card">
         
-        <p class="fac-name">Nisha Ravindranath</p>
+        <img class="fac-photo" src="she-speaks-nisha.jpg" alt="Nisha Ravindranath">
+      <p class="fac-name">Nisha Ravindranath</p>
         <p class="fac-org">Salam Spaces</p>
         <p class="fac-bio">Nisha Ravindranath is the founder of Salam Spaces, a GTA-based community initiative dedicated to creating meaningful programs, events, and spaces for Muslim children and families. A homeschooling mother and revert to Islam, Nisha brings a lived understanding of what it means to build a faith-rooted life from the inside out. Her work is grounded in community, connection, and the belief that Muslim families deserve spaces where they can grow together with intention. At She Speaks, she brings that same intention to the circle, holding space for women to name what they have been carrying and to speak it aloud.</p>
       </div>
       <div class="fac-card featured">
         
-        <p class="fac-name">Rimshah Ahmed</p>
+        <img class="fac-photo" src="she-speaks-rimshah.jpg" alt="Rimshah Ahmed">
+      <p class="fac-name">Rimshah Ahmed</p>
         <p class="fac-org">Olive Tree Institute</p>
         <p class="fac-bio">Rimshah Ahmed is a TEDx Ontario Public Service speaker, award-winning Speaker Slam Top 3 North America finalist, and founder of Olive Tree Institute. A program designer, educator, and Muslim community leader, she has spoken at the Canadian Mental Health Association (CMHA) National Conference and advocates for faith-rooted mental health support for Muslim women, youth, and neurodivergent families. Her work builds the programs, curricula, and spaces where Muslim communities grow into their fullest selves.</p>
       </div>
       <div class="fac-card">
         
-        <p class="fac-name">Maryam Anwer</p>
+        <img class="fac-photo" src="she-speaks-maryam.jpg" alt="Maryam Anwer">
+      <p class="fac-name">Maryam Anwer</p>
         <p class="fac-org">Taqwa Community</p>
         <p class="fac-bio">Maryam Anwer is an educator, speaker, and founder of The Taqwa Community, a faith-centered platform creating meaningful spaces for Muslim women to learn, reflect, and grow through their relationship with Allah(swt) and the Qur'an. She holds a certification as a life coach from Adwam and is currently enrolled at Qalam Seminary, deepening her foundation for building communities where women come as they are, grow in faith, and discover the impact they are capable of making. Her work rests on the belief that women who are given space to be heard without judgment become more courageous in using their voices.</p>
       </div>
     </div>
     <div class="fac-feature">
+      <img class="fac-photo" src="she-speaks-farah.jpg" alt="Dr. Farah Islam, PhD">
       <span class="feature-tag">Featured Speaker</span>
       <p class="fac-name">Dr. Farah Islam, PhD</p>
       <p class="fac-org">Mental Health Advocate, Professor &amp; Researcher</p>
       <p class="fac-bio">Dr. Farah Islam is a mental health advocate, professor, and researcher. She currently teaches in the Faculty of Social Sciences at McMaster University. She is a student in the Scholar of Islamic Sciences 'alimiyyah program at Mathabah Institute. Dr. Islam has served as the Director of Psychospiritual Studies at Yaqeen Institute for Islamic Research and on the board of Yaqeen Canada.</p>
       <p class="fac-bio">Dr. Islam serves in advisory roles for Nisa Foundation, Ruh Care, The Muslim Marriage Project, Rahmah Inclusive Ed., Being ME (Muslimah Empowered), and ABRAR Trauma and Mental Health Services.</p>
+    </div>
+    <div class="fac-mc">
+      <img class="mc-photo" src="she-speaks-amira.jpg" alt="Amira Hassan, Confidence Strategist and MC for She Speaks">
+      <div class="mc-body">
+        <span class="mc-tag">Your MC</span>
+        <p class="fac-name">Amira Hassan</p>
+        <p class="fac-org">Confidence Strategist &amp; Founder of Confident by Design&trade;</p>
+        <p class="fac-bio">Amira Hassan is a Confidence Strategist and the founder of Confident by Design&trade;, where she helps capable women move beyond self-doubt and build self-trust. She offers 1:1 coaching for personalized transformation and intensive group coaching through her Confident by Design&trade; program, where professionals learn and grow.</p>
+        <p class="fac-bio">Her focus on self-trust makes her a natural fit for a day about returning to the voice that was always yours. On December 5, she will be hosting the room with us, welcoming the women who gather and guiding the day from one session to the next.</p>
+      </div>
     </div>
     </div>
 </section>
