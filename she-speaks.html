@@ -207,6 +207,24 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
 .gallery-grid img{width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 6px 22px rgba(58,46,34,0.10)}
 @media(max-width:900px){.gallery-grid{column-count:2}}
 @media(max-width:720px){.gallery-section{padding:60px 24px}.gallery-head h2{font-size:30px}.gallery-grid{column-gap:10px}.gallery-grid figure{margin-bottom:10px}}
+.photo-credit{text-align:center;font-size:12px;letter-spacing:1px;color:var(--taupe);margin-top:28px}
+.photo-credit a,.thanks-grid a{color:var(--olive);text-decoration:none;border-bottom:1px solid var(--olive-light)}
+.thanks-section{background:var(--linen);padding:100px 40px}
+.thanks-inner{max-width:900px;margin:0 auto;text-align:center}
+.thanks-inner h2{font-family:'Eczar',serif;font-size:38px;font-weight:400;color:var(--espresso);line-height:1.25;margin-bottom:24px}
+.thanks-lead{font-size:16px;color:var(--warm);line-height:1.95;max-width:640px;margin:0 auto 56px}
+.thanks-h{font-family:'Eczar',serif;font-size:24px;font-weight:400;color:var(--espresso);margin-bottom:12px}
+.thanks-sub{font-size:15px;color:var(--warm);margin-bottom:24px}
+.thanks-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0 56px;text-align:center}
+.thanks-grid li{background:var(--cream);border:1px solid var(--sand);padding:20px 18px;display:flex;flex-direction:column;gap:6px}
+.thanks-grid li>a,.thanks-grid li>strong{font-family:'Eczar',serif;font-size:18px;font-weight:400;color:var(--espresso);align-self:center}
+.thanks-grid li>a{color:var(--olive)}
+.thanks-grid li>span{font-size:13px;color:var(--warm);line-height:1.6}
+.thanks-grid.partners li>a{font-size:15px;word-break:break-word}
+.thanks-close{font-size:16px;color:var(--warm);line-height:1.9;max-width:600px;margin:0 auto 20px}
+.thanks-light{font-family:'Eczar',serif;font-style:italic;font-size:24px;color:var(--olive)}
+@media(max-width:900px){.thanks-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.thanks-section{padding:60px 24px}.thanks-inner h2{font-size:28px}.thanks-grid{grid-template-columns:1fr}}
 .past-note{font-family:'Eczar',serif;font-style:italic;font-size:18px;color:var(--olive);margin-bottom:24px}
 </style>
 </head>
@@ -262,18 +280,57 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
   <div class="gallery-inner">
     <div class="gallery-head">
       <span class="section-label">The Day</span>
-      <h2>A few moments from December 5.</h2>
-      <p>Candlelight, honest words, and a room full of women returning to their voices. Thank you to everyone who made the day what it was.</p>
+      <h2>A room glowing like candlelight.</h2>
+      <p>Some of us found our way back to who we were created to be. Some said out loud what they had carried for years. Some closed their eyes and found stillness for the first time in a long while.</p>
+      <p style="margin-top:16px">We remembered the women we come from. We wrote down a truth and a dua, cried, and then smiled through it. We were gently reminded that our voices were always ours, and that coming back to them is a return.</p>
     </div>
     <div class="gallery-grid">
-      <figure><img src="she-speaks-event-room.jpg" alt="A speaker addressing the room beside the She Speaks backdrop and Olive Tree Institute banner" loading="lazy"></figure>
-      <figure><img src="she-speaks-event-team.jpg" alt="The She Speaks facilitators and speakers standing together as the MC addresses the room" loading="lazy"></figure>
-      <figure><img src="she-speaks-event-backdrop.jpg" alt="The She Speaks: A Return to Fitrah backdrop with candles along the stage" loading="lazy"></figure>
-      <figure><img src="she-speaks-event-speaker-1.jpg" alt="A speaker at the podium in front of the She Speaks backdrop" loading="lazy"></figure>
-      <figure><img src="she-speaks-event-favor.jpg" alt="A white thank-you gift bag tied with a green ribbon" loading="lazy"></figure>
-      <figure><img src="she-speaks-event-speaker-2.jpg" alt="A speaker at the podium beside the Olive Tree Institute banner" loading="lazy"></figure>
-      <figure><img src="she-speaks-event-speaker-3.jpg" alt="A speaker addressing the room from the podium" loading="lazy"></figure>
+      <figure><img src="she-speaks-event-room.jpg" width="1400" height="972" alt="A speaker addressing the room beside the She Speaks backdrop and Olive Tree Institute banner"></figure>
+      <figure><img src="she-speaks-event-green.jpg" width="1400" height="933" alt="A speaker in a sage green abaya and white hijab smiling as she addresses the room"></figure>
+      <figure><img src="she-speaks-event-team.jpg" width="1400" height="933" alt="The She Speaks facilitators and speakers standing together as the MC addresses the room"></figure>
+      <figure><img src="she-speaks-event-backdrop.jpg" width="898" height="1400" alt="The She Speaks: A Return to Fitrah backdrop with candles along the stage"></figure>
+      <figure><img src="she-speaks-event-speaker-1.jpg" width="1400" height="933" alt="A speaker at the podium in front of the She Speaks backdrop"></figure>
+      <figure><img src="she-speaks-event-favor.jpg" width="1400" height="1108" alt="A white thank-you gift bag tied with a green ribbon"></figure>
+      <figure><img src="she-speaks-event-speaker-2.jpg" width="1400" height="933" alt="A speaker at the podium beside the Olive Tree Institute banner"></figure>
+      <figure><img src="she-speaks-event-speaker-3.jpg" width="1400" height="933" alt="A speaker addressing the room from the podium"></figure>
     </div>
+    <p class="photo-credit">Photography: <a href="https://www.instagram.com/clicksbyaroojfatima/" target="_blank" rel="noopener">@clicksbyaroojfatima</a></p>
+  </div>
+</section>
+
+<!-- GRATITUDE -->
+<section class="thanks-section" id="gratitude">
+  <div class="thanks-inner">
+    <span class="section-label">With Gratitude</span>
+    <h2>Thank you for making it a place where it was safe to be soft.</h2>
+    <p class="thanks-lead">To every woman who showed up: you carried your stories, your hesitation, and your trust into that room. You are the reason it felt the way it did. JazakAllah khair, and may Allah(swt) bless every step you took to be there.</p>
+
+    <h3 class="thanks-h">Our Speakers &amp; Facilitators</h3>
+    <ul class="thanks-grid">
+      <li><a href="https://www.instagram.com/theamirahassanofficial/" target="_blank" rel="noopener">Amira Hassan</a><span>Our MC, who carried us through the day with grace and confidence.</span></li>
+      <li><a href="https://www.instagram.com/farah.islam.77/" target="_blank" rel="noopener">Dr. Farah Islam</a><span>Whose wisdom and compassion were felt in every word she shared.</span></li>
+      <li><a href="https://www.instagram.com/salam_spaces/" target="_blank" rel="noopener">Nisha Ravindranath</a><span>Who made us feel safe and held.</span></li>
+      <li><a href="https://www.instagram.com/thetaqwacommunity/" target="_blank" rel="noopener">Maryam Anwer</a><span>Who brought her faith-rooted spirit of Taqwa.</span></li>
+      <li><a href="https://www.instagram.com/breathebelongbecome/" target="_blank" rel="noopener">Zahra Bokhari</a><span>Who guided us back to our breath.</span></li>
+      <li class="plain"><strong>Nazish Sawant</strong><span>Psychospiritual Therapist (Qualifying), who held us all so gently from the background.</span></li>
+    </ul>
+
+    <h3 class="thanks-h">Our Vendors &amp; Partners</h3>
+    <p class="thanks-sub">JazakAllah khair to everyone who believed in this day and helped make it beautiful.</p>
+    <ul class="thanks-grid partners">
+      <li><a href="https://www.instagram.com/theartistcube/" target="_blank" rel="noopener">@theartistcube</a><span>Elevating Muslim artists and Muslim voices</span></li>
+      <li><a href="https://www.instagram.com/clicksbyaroojfatima/" target="_blank" rel="noopener">@clicksbyaroojfatima</a><span>Capturing these beautiful moments</span></li>
+      <li><a href="https://www.instagram.com/ruhcare/" target="_blank" rel="noopener">@ruhcare</a><span>Islamically aligned mental health support</span></li>
+      <li><a href="https://www.instagram.com/teamjabbar/" target="_blank" rel="noopener">@teamjabbar</a><span>Realtors to move you forward</span></li>
+      <li><a href="https://www.instagram.com/sabiqounbooks/" target="_blank" rel="noopener">@sabiqounbooks</a><span>Championing Muslim authors</span></li>
+      <li><a href="https://www.instagram.com/thecraftloom.co/" target="_blank" rel="noopener">@thecraftloom.co</a><span>Creative curated experiences</span></li>
+      <li><a href="https://www.instagram.com/zehra.aesthetics.studio/" target="_blank" rel="noopener">Zehra Aesthetics Studio</a><span>@zehra.aesthetics.studio</span></li>
+      <li><a href="https://www.instagram.com/daraabayas/" target="_blank" rel="noopener">@daraabayas</a><span>Abayas and modest clothing</span></li>
+      <li><a href="https://www.instagram.com/_zamancafe/" target="_blank" rel="noopener">@_zamancafe</a><span>Tea and chai</span></li>
+    </ul>
+
+    <p class="thanks-close">We pray Allah(swt) accepts it from all of us, puts barakah in everything we carry, and makes it lighter. Ameen.</p>
+    <p class="thanks-light">Carry the light forward...</p>
   </div>
 </section>
 
