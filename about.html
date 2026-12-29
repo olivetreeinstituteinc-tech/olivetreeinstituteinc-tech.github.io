@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>About | Olive Tree Institute</title>
 <meta name="description" content="Meet the founder and the story behind Olive Tree Institute, from a home school classroom to programs rooted in fitrah.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -20,9 +18,10 @@
 <meta name="twitter:title" content="About | Olive Tree Institute">
 <meta name="twitter:description" content="Meet the founder and the story behind Olive Tree Institute, from a home school classroom to programs rooted in fitrah.">
 <meta name="twitter:image" content="https://olivetreeinstitute.ca/social-share.jpg">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
+  <header class="site-header">
   <nav class="site-nav">
     <a href="index.html" class="brand">
       <img src="icon-green.png" alt="Olive Tree Institute">
@@ -33,11 +32,11 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html" aria-current="page">About</a></li>
       <li><a href="programs.html">Programs</a></li>
-      <li><a href="contact.html">Contact</a></li>
       <li><a href="resources.html">Resources</a></li>
-      
+      <li><a href="mailto:olivetreeinstitute.inc@gmail.com?subject=Question%20about%20OTI%20programs" class="nav-pill">Email Us</a></li>
     </ul>
   </nav>
+  </header>
   <script>
     document.querySelectorAll('.nav-toggle').forEach(function(btn){
       btn.addEventListener('click', function(){
@@ -48,8 +47,10 @@
     });
   </script>
   <div class="page-header-photo" style="--header-photo: url('about-header-bg.jpg');">
-    <p class="eyebrow">About</p>
-    <h1>Our Story</h1>
+    <div class="ph-frame">
+      <p class="eyebrow">About</p>
+      <h1>Our Story</h1>
+    </div>
   </div>
 
   <section class="section reveal">
@@ -124,7 +125,7 @@
         <li><a href="mailto:olivetreeinstitute.inc@gmail.com">Email</a></li>
         <li><a href="https://instagram.com/olive.tree.institute" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="contact.html">Contact</a></li>
-      <li><a href="resources.html">Resources</a></li>
+        <li><a href="resources.html">Resources</a></li>
       </ul>
     </div>
     <div class="foot-bottom">&copy; 2026 Olive Tree Institute Inc. All rights reserved.</div>
@@ -138,7 +139,7 @@
             revealObserver.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12 });
+      }, { threshold: 0.01 });
       document.querySelectorAll('.reveal').forEach(function(el) { revealObserver.observe(el); });
     } else {
       document.querySelectorAll('.reveal').forEach(function(el) { el.classList.add('in-view'); });

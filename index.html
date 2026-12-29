@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Olive Tree Institute</title>
 <meta name="description" content="Faith-rooted programs in public speaking, leadership, and character for Muslim youth and adults across the GTA.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -20,9 +18,10 @@
 <meta name="twitter:title" content="Olive Tree Institute">
 <meta name="twitter:description" content="Faith-rooted programs in public speaking, leadership, and character for Muslim youth and adults across the GTA.">
 <meta name="twitter:image" content="https://olivetreeinstitute.ca/social-share.jpg">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
+  <header class="site-header">
   <nav class="site-nav">
     <a href="index.html" class="brand">
       <img src="icon-green.png" alt="Olive Tree Institute">
@@ -33,11 +32,12 @@
       <li><a href="index.html" aria-current="page">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="programs.html">Programs</a></li>
-      <li><a href="contact.html">Contact</a></li>
       <li><a href="resources.html">Resources</a></li>
       
+      <li><a href="mailto:olivetreeinstitute.inc@gmail.com?subject=Question%20about%20OTI%20programs" class="nav-pill">Email Us</a></li>
     </ul>
   </nav>
+  </header>
   <script>
     document.querySelectorAll('.nav-toggle').forEach(function(btn){
       btn.addEventListener('click', function(){
@@ -52,11 +52,12 @@
       <div>
         <img src="logo-green.png" alt="Olive Tree Institute" class="hero-logo">
         <p class="eyebrow">Some Things Take Root Before They Rise</p>
-        <h1>Confidence and leadership, built on faith.</h1>
+        <h1>Confidence and leadership, built on <em>faith.</em></h1>
+        <div class="ornament"><span></span></div>
         <p class="lead">Confidence without direction fades fast. Olive Tree Institute builds both, rooted in faith, rooted in the idea that growth starts with remembering who you are. Structured, multi-week programs for Muslim youth, families, and adults across the GTA.</p>
         <div class="btn-row">
           <a href="programs.html" class="btn btn-primary">Explore Programs</a>
-          <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+          <a href="about.html" class="btn btn-outline">Our Story</a>
         </div>
       </div>
       <div class="hero-branch-inline"><svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -105,6 +106,7 @@
 
   <section class="section reveal">
     <div class="wrap">
+      <span class="kicker">Our Approach</span>
       <h2 class="section-title">What We Build</h2>
       <p class="section-sub">Every program starts from the same three commitments.</p>
       <div class="value-grid">
@@ -146,22 +148,48 @@
   </g>
 </svg></div>
 
-  <section class="section section-light reveal">
+  <section class="section section-light reveal" id="testimonials">
     <div class="wrap">
+      <span class="kicker">Kind Words</span>
+      <h2 class="section-title">What Parents Are Saying</h2>
+      <p class="section-sub">From families in our Confident Communicators program.</p>
+      <div class="testi-grid">
+        <figure class="testi-card" style="margin:0">
+          <svg class="q-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17h3l2-4V7H5v6h3l-2 4zm8 0h3l2-4V7h-6v6h3l-2 4z"/></svg>
+          <blockquote>I loved watching her learn to put her thoughts into words, write them into a speech, and then deliver it so beautifully at the end. All under her gentle, loving guidance.</blockquote>
+          <div class="rule"></div>
+          <figcaption><p class="who">Anoosh Sayeed</p><p class="role">Parent, Confident Communicators</p></figcaption>
+        </figure>
+        <figure class="testi-card" style="margin:0">
+          <svg class="q-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17h3l2-4V7H5v6h3l-2 4zm8 0h3l2-4V7h-6v6h3l-2 4z"/></svg>
+          <blockquote>Before joining Confident Communicators, my boys needed more confidence and practice expressing themselves in front of others. After only a few sessions, I noticed real improvement in their public-speaking skills, confidence, and ability to communicate their ideas clearly.</blockquote>
+          <div class="rule"></div>
+          <figcaption><p class="who">Zulfah Adeiza</p><p class="role">Parent, Confident Communicators</p></figcaption>
+        </figure>
+        <figure class="testi-card" style="margin:0">
+          <svg class="q-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17h3l2-4V7H5v6h3l-2 4zm8 0h3l2-4V7h-6v6h3l-2 4z"/></svg>
+          <blockquote>My daughter absolutely loved the program! I&rsquo;ve noticed a real growth in her confidence, and she learned valuable techniques and ethics of public speaking, as well as the importance of communicating respectfully.</blockquote>
+          <div class="rule"></div>
+          <figcaption><p class="who">Seher Atasever</p><p class="role">Parent, Confident Communicators</p></figcaption>
+        </figure>
+        <figure class="testi-card" style="margin:0">
+          <svg class="q-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17h3l2-4V7H5v6h3l-2 4zm8 0h3l2-4V7h-6v6h3l-2 4z"/></svg>
+          <blockquote>Little did I know that a few weeks later, I would be tearing up as I watched these young kids step out of their comfort zones and deliver a powerful performance&hellip; She recognizes the strengths of each student and brings out the best in them.</blockquote>
+          <div class="rule"></div>
+          <figcaption><p class="who">Sara Desin</p><p class="role">Parent, Confident Communicators</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="wrap">
+      <span class="kicker">Latest</span>
       <h2 class="section-title">Program Updates</h2>
       <p class="section-sub">Highlights from our latest gathering and what is coming next.</p>
       <div class="program-carousel" id="program-carousel">
         <div class="carousel-viewport">
           <div class="carousel-track" id="carousel-track">
-
-            <div class="carousel-slide">
-              <div class="program-card">
-                <span class="program-status">After Ramadan</span>
-                <h3>Our Next Set of Programs</h3>
-                <p>New programs for youth, families, and adults open after Ramadan. Reach out and we will let you know as soon as registration opens.</p>
-                <a href="mailto:olivetreeinstitute.inc@gmail.com?subject=Notify%20me%20about%20the%20next%20OTI%20programs" class="btn btn-primary" style="margin-top:16px;">Get Notified</a>
-              </div>
-            </div>
 
             <div class="carousel-slide">
               <div class="program-card">
@@ -188,7 +216,6 @@
         <div class="carousel-dots" id="carousel-dots">
           <button class="carousel-dot active" data-index="0" aria-label="Show slide 1"></button>
           <button class="carousel-dot" data-index="1" aria-label="Show slide 2"></button>
-          <button class="carousel-dot" data-index="2" aria-label="Show slide 3"></button>
         </div>
       </div>
     </div>
@@ -226,7 +253,7 @@
     })();
   </script>
 
-  <section class="section reveal">
+  <section class="section section-light reveal">
     <div class="wrap founder-block">
       <div class="founder-photo"><img src="founder-photo.jpg" alt="Rimshah Ahmed, founder of Olive Tree Institute"></div>
       <div>
@@ -237,6 +264,10 @@
       </div>
     </div>
   </section>
+  <div class="band">
+    <h2>Questions about a program? We would love to hear from you.</h2>
+    <p class="attribution" style="margin-top:22px;"><a href="mailto:olivetreeinstitute.inc@gmail.com?subject=Question%20about%20OTI%20programs" class="btn btn-primary" style="margin-left:0;">Email Us</a></p>
+  </div>
   <footer>
     <div class="wrap">
       <div>
@@ -247,7 +278,7 @@
         <li><a href="mailto:olivetreeinstitute.inc@gmail.com">Email</a></li>
         <li><a href="https://instagram.com/olive.tree.institute" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="contact.html">Contact</a></li>
-      <li><a href="resources.html">Resources</a></li>
+        <li><a href="resources.html">Resources</a></li>
       </ul>
     </div>
     <div class="foot-bottom">&copy; 2026 Olive Tree Institute Inc. All rights reserved.</div>
@@ -261,7 +292,7 @@
             revealObserver.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12 });
+      }, { threshold: 0.01 });
       document.querySelectorAll('.reveal').forEach(function(el) { revealObserver.observe(el); });
     } else {
       document.querySelectorAll('.reveal').forEach(function(el) { el.classList.add('in-view'); });

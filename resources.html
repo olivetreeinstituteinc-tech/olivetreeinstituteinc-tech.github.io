@@ -4,25 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Resources | Olive Tree Institute</title>
-<meta name="description" content="Free resources from Olive Tree Institute, including the Olive Branch family conversation card game, the Heart Check feelings workbook, and further reading on the research behind our approach.">
+<meta name="description" content="Free resources from Olive Tree Institute, including the Olive Branch family conversation card game, the Catch the Trap thinking-traps game, the Heart Check feelings workbook, and further reading on the research behind our approach.">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Resources | Olive Tree Institute">
-<meta property="og:description" content="Free resources from Olive Tree Institute, including the Olive Branch family conversation card game, the Heart Check feelings workbook, and further reading on the research behind our approach.">
+<meta property="og:description" content="Free resources from Olive Tree Institute, including the Olive Branch family conversation card game, the Catch the Trap thinking-traps game, the Heart Check feelings workbook, and further reading on the research behind our approach.">
 <meta property="og:image" content="https://olivetreeinstitute.ca/social-share.jpg">
 <meta property="og:url" content="https://olivetreeinstitute.ca/resources.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Resources | Olive Tree Institute">
-<meta name="twitter:description" content="Free resources from Olive Tree Institute, including the Olive Branch family conversation card game, the Heart Check feelings workbook, and further reading on the research behind our approach.">
+<meta name="twitter:description" content="Free resources from Olive Tree Institute, including the Olive Branch family conversation card game, the Catch the Trap thinking-traps game, the Heart Check feelings workbook, and further reading on the research behind our approach.">
 <meta name="twitter:image" content="https://olivetreeinstitute.ca/social-share.jpg">
-<link rel="stylesheet" href="style.css?v=7">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <header class="site-header">
   <nav class="site-nav">
     <a href="index.html" class="brand">
       <img src="icon-green.png" alt="Olive Tree Institute">
@@ -33,10 +32,11 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="programs.html">Programs</a></li>
-      <li><a href="contact.html">Contact</a></li>
       <li><a href="resources.html" aria-current="page">Resources</a></li>
+      <li><a href="mailto:olivetreeinstitute.inc@gmail.com?subject=Question%20about%20OTI%20programs" class="nav-pill">Email Us</a></li>
     </ul>
   </nav>
+  </header>
   <script>
     document.querySelectorAll('.nav-toggle').forEach(function(btn){
       btn.addEventListener('click', function(){
@@ -61,6 +61,13 @@
       <p>Communication is the foundation everything else gets built on: leadership, public speaking, confidence. That foundation gets built at a table in ordinary conversation, years before anyone is thinking about leadership at all. That's what this game is for.</p>
       <p style="margin-top:24px;">
         <a href="https://olivetreeinstitute.ca/olive-branch/" class="btn btn-primary" target="_blank" rel="noopener">Play Olive Branch</a>
+      </p>
+
+      <h3 style="font-family: var(--serif); font-size: 1.4rem; margin: 48px 0 8px;">Catch the Trap: A Family Game About Thinking Traps</h3>
+      <p>A free, browser-based game that teaches the 13 thinking traps (cognitive distortions) every family falls into, from All or Nothing and Mind Reader, Fortune Teller to The Shoulds and Feelings Are Facts. Pass one phone around, learn each trap in a short lesson, then play to make it stick. Five games and thirteen short lessons, each with a Quran reflection, and every step adds an olive to your family&rsquo;s tree.</p>
+      <p>Parents, teens, and kids can play together or on their own, and no names or answers are collected. It is built for learning and conversation, not therapy.</p>
+      <p style="margin-top:24px;">
+        <a href="https://olivetreeinstitute.ca/catch-the-trap/" class="btn btn-primary" target="_blank" rel="noopener">Play Catch the Trap</a>
       </p>
 
       <h3 style="font-family: var(--serif); font-size: 1.4rem; margin: 48px 0 8px;">Heart Check: A 5-Week Feelings Workbook</h3>
@@ -117,6 +124,7 @@
         <li><a href="mailto:olivetreeinstitute.inc@gmail.com">Email</a></li>
         <li><a href="https://instagram.com/olive.tree.institute" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a href="resources.html">Resources</a></li>
       </ul>
     </div>
     <div class="foot-bottom">&copy; 2026 Olive Tree Institute Inc. All rights reserved.</div>
@@ -130,7 +138,7 @@
             revealObserver.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12 });
+      }, { threshold: 0.01 });
       document.querySelectorAll('.reveal').forEach(function(el) { revealObserver.observe(el); });
     } else {
       document.querySelectorAll('.reveal').forEach(function(el) { el.classList.add('in-view'); });

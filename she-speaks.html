@@ -17,7 +17,8 @@
 <meta name="twitter:title" content="She Speaks: A Return to Fitrah">
 <meta name="twitter:description" content="She Speaks: A Return to Fitrah was an intimate full-day gathering for Muslim women in Oakville on Saturday, December 5, 2026, hosted by Olive Tree Institute.">
 <meta name="twitter:image" content="https://olivetreeinstitute.ca/she-speaks-event-group.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Eczar:wght@400;500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=8">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -37,10 +38,6 @@
 html{scroll-behavior:smooth}
 body{font-family:'Lato',sans-serif;font-weight:300;background:var(--cream);color:var(--espresso);line-height:1.8;-webkit-font-smoothing:antialiased;font-size:16px}
 
-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,0.97);backdrop-filter:blur(8px);padding:16px 40px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--sand)}
-.nav-logo{font-family:'Eczar',serif;font-size:12px;letter-spacing:3px;color:var(--taupe);text-transform:uppercase;text-decoration:none}
-.nav-cta{background:var(--olive);color:var(--white);font-family:'Lato',sans-serif;font-size:11px;font-weight:400;letter-spacing:2px;text-transform:uppercase;padding:10px 24px;text-decoration:none;border-radius:2px;transition:background 0.2s}
-.nav-cta:hover{background:var(--espresso)}
 
 /* BANNER */
 .banner-img{width:100%;display:block;height:400px;object-fit:cover;object-position:center top;margin-top:58px}@media(max-width:720px){.banner-img{height:220px;margin-top:54px}}
@@ -51,7 +48,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 .hero-meta-item{text-align:center;padding:20px 40px;flex:1;min-width:160px}
 .hero-meta-item:not(:last-child){border-right:1px solid var(--sand)}
 .hero-meta-label{font-size:9px;letter-spacing:3px;color:var(--taupe);text-transform:uppercase;margin-bottom:5px}
-.hero-meta-value{font-family:'Eczar',serif;font-size:17px;color:var(--espresso)}
+.hero-meta-value{font-family:'Cormorant Garamond',Georgia,serif;font-size:17px;color:var(--espresso)}
 .hero-btn-wrap{text-align:center}
 .hero-btn{display:inline-block;background:var(--olive);color:var(--white);font-family:'Lato',sans-serif;font-size:11px;font-weight:400;letter-spacing:2px;text-transform:uppercase;padding:16px 44px;text-decoration:none;border-radius:2px;transition:background 0.2s}
 .hero-btn:hover{background:var(--espresso)}
@@ -59,12 +56,12 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 /* FLYER */
 .flyer-section{background:var(--white);padding:100px 40px}
 .flyer-inner{max-width:960px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-.flyer-text h2{font-family:'Eczar',serif;font-size:38px;font-weight:400;color:var(--espresso);margin-bottom:20px;line-height:1.2}
+.flyer-text h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:38px;font-weight:400;color:var(--espresso);margin-bottom:20px;line-height:1.2}
 .flyer-text p{font-size:16px;color:var(--warm);line-height:1.9;margin-bottom:32px}
 .price-block{display:flex;gap:16px;margin-bottom:32px}
 .price-item{padding:20px 24px;border:1px solid var(--sand);flex:1}
 .price-label{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--taupe);margin-bottom:6px}
-.price-amount{font-family:'Eczar',serif;font-size:32px;color:var(--espresso);margin-bottom:4px}
+.price-amount{font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;color:var(--espresso);margin-bottom:4px}
 .price-date{font-size:11px;color:var(--taupe)}
 .price-item.featured{background:var(--olive-pale);border-color:var(--olive-light)}
 .price-item.featured .price-amount{color:var(--olive)}
@@ -77,7 +74,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 .about-section{background:var(--cream);padding:100px 40px}
 .about-inner{max-width:640px;margin:0 auto;text-align:center}
 .section-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--olive-light);margin-bottom:24px;display:block}
-.about-inner h2{font-family:'Eczar',serif;font-size:40px;font-weight:400;color:var(--espresso);margin-bottom:28px;line-height:1.25}
+.about-inner h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:400;color:var(--espresso);margin-bottom:28px;line-height:1.25}
 .about-inner p{font-size:16px;color:var(--warm);line-height:1.95;margin-bottom:20px}
 .olive-line{width:40px;height:2px;background:var(--olive);margin:32px auto}
 
@@ -90,7 +87,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 .program-item:last-child{border-bottom:none}
 .program-dot{width:5px;height:5px;border-radius:50%;background:var(--olive);flex-shrink:0;margin-top:9px}
 .program-item.is-break .program-dot{background:var(--sand)}
-.program-name{font-family:'Eczar',serif;font-size:19px;font-weight:400;color:var(--espresso);margin-bottom:2px;line-height:1.3}
+.program-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;font-weight:400;color:var(--espresso);margin-bottom:2px;line-height:1.3}
 .program-item.is-break .program-name{font-family:'Lato',sans-serif;font-size:11px;font-weight:300;letter-spacing:2px;color:var(--taupe);text-transform:uppercase}
 .program-lead{font-size:13px;color:var(--taupe);letter-spacing:0.3px}
 
@@ -102,9 +99,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 .fac-card.featured{background:var(--olive-pale)}
 .fac-card:not(:last-child){border-right:1px solid var(--fac-border)}
 .fac-photo{width:100%;max-width:200px;display:block;margin:0 auto 20px;border-radius:3px}
-.fac-name{font-family:'Eczar',serif;font-size:18px;color:var(--espresso);margin-bottom:4px}
+.fac-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;color:var(--espresso);margin-bottom:4px}
 .fac-org{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--taupe);margin-bottom:16px}
-.fac-number{font-family:'Eczar',serif;font-size:48px;font-weight:400;color:#B8A898;line-height:1;margin-bottom:20px}
+.fac-number{font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:400;color:#B8A898;line-height:1;margin-bottom:20px}
 .fac-card.featured .fac-number{color:#B8C4A0}
 .fac-bio{font-size:14px;color:var(--warm);line-height:1.8}
 .fac-card.featured .fac-org{color:var(--olive-light)}
@@ -126,25 +123,25 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 .with-strip{display:flex;align-items:center;gap:32px;padding:32px 40px;border:1px solid var(--fac-border);border-top:none;background:var(--white)}
 .with-photo{width:110px;flex-shrink:0;border-radius:3px}
 .with-label{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--taupe);margin-bottom:8px}
-.with-name{font-family:'Eczar',serif;font-size:20px;color:var(--espresso);margin-bottom:4px}
+.with-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;color:var(--espresso);margin-bottom:4px}
 .with-org{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--taupe)}
 
 /* VENUE */
 .venue-section{background:var(--linen);padding:100px 40px}
 .venue-inner{max-width:640px;margin:0 auto;text-align:center}
-.venue-inner h2{font-family:'Eczar',serif;font-size:40px;font-weight:400;color:var(--espresso);margin-bottom:8px}
+.venue-inner h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:400;color:var(--espresso);margin-bottom:8px}
 .venue-addr{font-size:13px;color:var(--taupe);letter-spacing:1.5px;margin-bottom:40px}
 .venue-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-bottom:40px}
 .venue-cell{background:var(--cream);padding:24px 16px;text-align:center}
 .venue-cell-label{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--taupe);margin-bottom:6px}
-.venue-cell-val{font-family:'Eczar',serif;font-size:18px;color:var(--espresso)}
+.venue-cell-val{font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;color:var(--espresso)}
 .venue-note{font-size:15px;color:var(--warm);line-height:1.85}
 
 /* CTA */
 .cta-section{background:var(--espresso);padding:100px 40px;text-align:center;position:relative}
 .cta-section::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--olive)}
-.cta-section h2{font-family:'Eczar',serif;font-size:clamp(36px,6vw,60px);font-weight:400;color:var(--cream);margin-bottom:12px;line-height:1.2}
-.cta-section p{font-family:'Eczar',serif;font-style:italic;font-size:20px;color:var(--taupe);margin-bottom:44px}
+.cta-section h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(36px,6vw,60px);font-weight:400;color:var(--cream);margin-bottom:12px;line-height:1.2}
+.cta-section p{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:20px;color:var(--taupe);margin-bottom:44px}
 .cta-btn{display:inline-block;background:var(--olive);color:var(--white);font-family:'Lato',sans-serif;font-size:11px;font-weight:400;letter-spacing:2px;text-transform:uppercase;padding:18px 52px;text-decoration:none;border-radius:2px;transition:background 0.2s}
 .cta-btn:hover{background:var(--olive-light)}
 .cta-note{font-size:11px;color:var(--warm);margin-top:20px;letter-spacing:1px}
@@ -157,7 +154,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 .faq-inner .section-label{text-align:center;display:block;margin-bottom:48px}
 .faq-item{border-bottom:1px solid var(--fac-border)}
 .faq-item:first-child{border-top:1px solid var(--fac-border)}
-.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;font-family:'Eczar',serif;font-size:19px;color:var(--espresso);line-height:1.4}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;color:var(--espresso);line-height:1.4}
 .faq-item summary::-webkit-details-marker{display:none}
 .faq-item summary::after{content:'';flex-shrink:0;width:9px;height:9px;border-right:2px solid var(--olive);border-bottom:2px solid var(--olive);transform:rotate(45deg);margin-top:-4px;transition:transform .25s ease}
 .faq-item[open] summary::after{transform:rotate(225deg);margin-top:4px}
@@ -167,15 +164,14 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,
 
 /* FOOTER */
 footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);padding:48px 40px;text-align:center}
-.footer-logo{font-family:'Eczar',serif;font-size:13px;letter-spacing:3px;color:var(--taupe);text-transform:uppercase;margin-bottom:16px}
-.footer-tagline{font-family:'Eczar',serif;font-style:italic;font-size:15px;color:rgba(255,255,255,0.3);margin-bottom:20px}
+.footer-logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:13px;letter-spacing:3px;color:var(--taupe);text-transform:uppercase;margin-bottom:16px}
+.footer-tagline{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:15px;color:rgba(255,255,255,0.3);margin-bottom:20px}
 .footer-links{font-size:12px;color:var(--taupe);letter-spacing:1px;margin-bottom:6px}
 .footer-links a{color:var(--taupe);text-decoration:none}
 .footer-links a:hover{color:var(--cream)}
 
 /* RESPONSIVE */
 @media(max-width:720px){
-  nav{padding:14px 20px}
   .hero-meta{flex-direction:column;border:none;gap:0}
   .hero-meta-item{border-right:none!important;border-bottom:1px solid var(--sand)}
   .hero-meta-section{padding:40px 20px}
@@ -200,7 +196,7 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
 .gallery-section{background:var(--cream);padding:100px 40px}
 .gallery-inner{max-width:1040px;margin:0 auto}
 .gallery-head{text-align:center;max-width:620px;margin:0 auto 56px}
-.gallery-head h2{font-family:'Eczar',serif;font-size:40px;font-weight:400;color:var(--espresso);margin-bottom:16px;line-height:1.25}
+.gallery-head h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:400;color:var(--espresso);margin-bottom:16px;line-height:1.25}
 .gallery-head p{font-size:16px;color:var(--warm);line-height:1.9}
 .gallery-grid{column-count:3;column-gap:16px}
 .gallery-grid figure{break-inside:avoid;margin:0 0 16px}
@@ -211,29 +207,147 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
 .photo-credit a,.thanks-grid a{color:var(--olive);text-decoration:none;border-bottom:1px solid var(--olive-light)}
 .thanks-section{background:var(--linen);padding:100px 40px}
 .thanks-inner{max-width:900px;margin:0 auto;text-align:center}
-.thanks-inner h2{font-family:'Eczar',serif;font-size:38px;font-weight:400;color:var(--espresso);line-height:1.25;margin-bottom:24px}
+.thanks-inner h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:38px;font-weight:400;color:var(--espresso);line-height:1.25;margin-bottom:24px}
 .thanks-lead{font-size:16px;color:var(--warm);line-height:1.95;max-width:640px;margin:0 auto 56px}
-.thanks-h{font-family:'Eczar',serif;font-size:24px;font-weight:400;color:var(--espresso);margin-bottom:12px}
+.thanks-h{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:400;color:var(--espresso);margin-bottom:12px}
 .thanks-sub{font-size:15px;color:var(--warm);margin-bottom:24px}
 .thanks-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0 56px;text-align:center}
 .thanks-grid li{background:var(--cream);border:1px solid var(--sand);padding:20px 18px;display:flex;flex-direction:column;gap:6px}
-.thanks-grid li>a,.thanks-grid li>strong{font-family:'Eczar',serif;font-size:18px;font-weight:400;color:var(--espresso);align-self:center}
+.thanks-grid li>a,.thanks-grid li>strong{font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;font-weight:400;color:var(--espresso);align-self:center}
 .thanks-grid li>a{color:var(--olive)}
 .thanks-grid li>span{font-size:13px;color:var(--warm);line-height:1.6}
 .thanks-grid.partners li>a{font-size:15px;word-break:break-word}
 .thanks-close{font-size:16px;color:var(--warm);line-height:1.9;max-width:600px;margin:0 auto 20px}
-.thanks-light{font-family:'Eczar',serif;font-style:italic;font-size:24px;color:var(--olive)}
+.thanks-light{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:24px;color:var(--olive)}
 @media(max-width:900px){.thanks-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){.thanks-section{padding:60px 24px}.thanks-inner h2{font-size:28px}.thanks-grid{grid-template-columns:1fr}}
-.past-note{font-family:'Eczar',serif;font-style:italic;font-size:18px;color:var(--olive);margin-bottom:24px}
+.past-note{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:18px;color:var(--olive);margin-bottom:24px}
+
+/* ===== SITE REFRESH: brighter, same family as the rest of the site ===== */
+:root{
+  --cream:#FFFFFF; --linen:#F6F0E3; --sand:#E5D8BC; --taupe:#7F6029; --warm:#3A4D40;
+  --espresso:#1F3A24; --olive:#2E4A34; --olive-light:#5C8A66; --olive-pale:#F3EADA;
+  --fac-bg:#FFFFFF; --fac-border:#E8DCC3;
+  --gold:#B08A45; --gold-deep:#7F6029; --gold-light:#D9C08A; --bark:#3E2B1C;
+}
+body{font-weight:300}
+.banner-img{margin-top:0!important;height:auto!important;max-height:none!important}
+.gallery-section{padding-top:24px!important}
+.hero-meta-value{line-height:1.35}
+.hero-meta-item{padding:24px 28px}
+/* type */
+.flyer-text h2,.about-inner h2,.venue-inner h2,.gallery-head h2,.thanks-inner h2{font-weight:500;font-size:clamp(2.2rem,4.2vw,3rem);line-height:1.15}
+.flyer-text h2{font-size:clamp(2rem,3.4vw,2.6rem)}
+.thanks-h{font-size:28px;font-weight:500}
+.fac-name{font-size:22px;font-weight:600}
+.fac-feature .fac-name,.fac-mc .fac-name{font-size:30px;font-weight:600}
+.program-name{font-size:22px;font-weight:600}
+.hero-meta-value{font-size:21px;font-weight:600}
+.venue-cell-val,.with-name{font-size:21px;font-weight:600}
+.thanks-grid li>a,.thanks-grid li>strong{font-size:21px;font-weight:600}
+.thanks-grid.partners li>a{font-size:17px}
+.faq-item summary,.past-note{font-weight:500}
+.past-note,.thanks-light{font-size:26px}
+.fac-number{font-weight:500}
+.section-label{color:var(--gold-deep);font-weight:700;letter-spacing:.24em;font-size:.72rem}
+.about-inner p,.flyer-text p,.thanks-lead,.thanks-close,.venue-note,.gallery-head p,.fac-bio{font-weight:300;line-height:1.85}
+.olive-line{height:1px;background:var(--gold);width:48px}
+/* sections */
+.hero-meta-section,.about-section,.flyer-section,.gallery-section,.thanks-section,.program-section,.venue-section,.facilitators-section{padding-top:112px;padding-bottom:112px}
+.hero-meta-section{padding-top:64px;padding-bottom:64px;background:var(--linen)}
+.about-section{background:#fff}
+.program-section{background:var(--linen)}
+.venue-section{background:var(--linen)}
+.gallery-section{background:#fff}
+.thanks-section{background:var(--linen)}
+.flyer-section{background:#fff}
+.hero-meta{border-radius:14px;border-color:rgba(176,138,69,.45);background:#fff;overflow:hidden}
+.hero-meta-item:not(:last-child){border-right-color:rgba(176,138,69,.3)}
+.hero-meta-label,.with-label,.venue-cell-label{color:var(--gold-deep);font-weight:700;letter-spacing:.22em}
+/* buttons */
+.hero-btn,.cta-btn,.ticket-btn{border-radius:999px;font-size:.74rem;font-weight:700;letter-spacing:.18em;padding:17px 38px}
+.hero-btn{background:#1F3A24}
+.hero-btn:hover{background:#2E4A34}
+.cta-btn{background:var(--gold-light);color:#1F3A24;padding:18px 48px}
+.cta-btn:hover{background:#fff;color:#1F3A24}
+/* cards, images */
+.flyer-inner img{border-radius:14px!important;box-shadow:0 20px 50px rgba(31,58,36,.14)!important}
+.gallery-grid img{border-radius:12px;box-shadow:0 10px 30px rgba(31,58,36,.12)}
+.thanks-grid li{background:#fff;border:1px solid rgba(176,138,69,.3);border-radius:12px;padding:24px 18px}
+.thanks-grid li>a{color:var(--gold-deep)}
+.thanks-grid li>span{font-weight:300;color:#4A5E4F}
+.photo-credit a,.thanks-grid a{color:var(--gold-deep);border-bottom-color:rgba(176,138,69,.55)}
+.photo-credit{color:var(--gold-deep)}
+.thanks-light,.past-note{color:var(--gold-deep)}
+.fac-grid,.fac-feature,.fac-mc,.with-strip{border-color:var(--fac-border)}
+.fac-feature{background:#FBF6EA;border-top:2px solid var(--gold)}
+.fac-card.featured{background:#FBF6EA}
+.fac-feature .feature-tag,.mc-tag{color:var(--gold-deep);border-color:rgba(176,138,69,.7);border-radius:999px;font-weight:700;letter-spacing:.18em;font-size:.68rem}
+.fac-feature .fac-org,.fac-mc .fac-org,.fac-card.featured .fac-org{color:var(--gold-deep)}
+.fac-number,.fac-card.featured .fac-number{color:var(--gold-light)}
+.fac-photo,.mc-photo{box-shadow:0 8px 24px rgba(31,58,36,.12)}
+.program-dot{background:var(--gold)}
+.program-item{border-bottom-color:rgba(176,138,69,.28)}
+.venue-grid{gap:12px}
+.venue-cell{background:#fff;border:1px solid rgba(176,138,69,.3);border-radius:12px}
+.faq-item summary::after{border-color:var(--gold)}
+/* CTA + footer on the site's dark green */
+.cta-section{background:#1F3A24}
+.cta-section::before{background:var(--gold)}
+.cta-section h2{color:#FBF9F4;font-weight:500}
+.cta-section p{color:var(--gold-light)}
+.cta-note{color:rgba(251,249,244,.6)}
+footer{background:#1F3A24;border-top:none}
+.footer-logo{color:var(--gold-light)}
+.footer-tagline{color:rgba(251,249,244,.6)}
+.footer-links,.footer-links a{color:#9DB8A2}
+.footer-links a:hover{color:var(--gold-light)}
+@media(max-width:720px){
+  .hero-meta-section{padding-top:40px;padding-bottom:40px}
+  .about-section,.program-section,.facilitators-section,.faq-section,.gallery-section,.thanks-section,.flyer-section,.venue-section{padding-top:72px;padding-bottom:72px}
+  .hero-meta{border-radius:12px}
+}
+
+/* v3 */
+.program-list{display:block;gap:0}
+.venue-grid{grid-template-columns:repeat(2,1fr)}
+.fold>summary{display:table;margin:0 auto 40px;cursor:pointer;list-style:none;padding:14px 34px;border:1px solid var(--gold);border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#1F3A24;transition:background .2s}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary:hover{background:#fff}
+.fold[open]>summary{background:#fff}
+.fold:not([open])>summary{margin-bottom:0}
+body{font-weight:400}
+.about-inner p,.flyer-text p,.thanks-lead,.thanks-close,.venue-note,.gallery-head p,.fac-bio,.thanks-grid li>span{font-weight:400}
+@media(max-width:720px){.venue-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
-<nav>
-  <a href="https://olivetreeinstitute.ca" class="nav-logo">Olive Tree Institute</a>
-  <a href="mailto:olivetreeinstitute.inc@gmail.com?subject=She%20Speaks%3A%20next%20gathering" class="nav-cta">Next Gathering</a>
-</nav>
+<header class="site-header">
+  <nav class="site-nav">
+    <a href="index.html" class="brand">
+      <img src="icon-green.png" alt="Olive Tree Institute">
+      <span class="brand-name">Olive Tree Institute</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html" aria-current="page">Programs</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="mailto:olivetreeinstitute.inc@gmail.com?subject=Question%20about%20OTI%20programs" class="nav-pill">Email Us</a></li>
+    </ul>
+  </nav>
+</header>
+<script>
+  document.querySelectorAll('.nav-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var links = btn.nextElementSibling;
+      var open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  });
+</script>
 
 <!-- BANNER -->
 <img src="she-speaks-banner.jpg" alt="She Speaks: A Return to Fitrah" class="banner-img">
@@ -250,14 +364,7 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
       <p class="hero-meta-label">Location</p>
       <p class="hero-meta-value">My Vitae, Oakville</p>
     </div>
-    <div class="hero-meta-item">
-      <p class="hero-meta-label">Capacity</p>
-      <p class="hero-meta-value">35 Women</p>
     </div>
-    </div>
-  <div class="hero-btn-wrap">
-    <a href="mailto:olivetreeinstitute.inc@gmail.com?subject=She%20Speaks%3A%20next%20gathering" class="hero-btn">Hear About the Next Gathering</a>
-  </div>
 </section>
 
 <!-- FLYER + RECAP -->
@@ -270,7 +377,6 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
       <h2>A day built for the woman who forgot how to take up space.</h2>
       <p>She Speaks: A Return to Fitrah took place on Saturday, December 5, 2026, at My Vitae in Oakville. It was an intimate full-day gathering for Muslim women, opened by Rimshah Ahmed, hosted by Amira Hassan, and featuring a session with Dr. Farah Islam, PhD, alongside sessions led by Nisha Ravindranath and Maryam Anwer.</p>
       <p class="past-note">Thank you to every woman who joined us.</p>
-      <a href="mailto:olivetreeinstitute.inc@gmail.com?subject=She%20Speaks%3A%20next%20gathering" class="ticket-btn">Hear About the Next Gathering</a>
     </div>
   </div>
 </section>
@@ -340,16 +446,17 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
     <span class="section-label">About the Day</span>
     <h2>You were not born silent. That came later.</h2>
     <div class="olive-line"></div>
-    <p>She Speaks: A Return to Fitrah is rooted in the Islamic concept of fitrah, the innate God-given nature every person is born with.</p>
-    <p>Somewhere along the way, most of us learned to make ourselves smaller. In rooms, in relationships, in our own minds. This is a full day of guided reflection, embodied voice practice, Islamic meditation, and honest conversation in a circle of women who understand exactly what you mean.</p>
-    <p><strong style="font-weight:700">35 women.</strong> One room. A return to the voice that was always yours.</p>
+    <p>She Speaks: A Return to Fitrah was rooted in the Islamic concept of fitrah, the innate God-given nature every person is born with.</p>
+    <p>Somewhere along the way, most of us learned to make ourselves smaller. In rooms, in relationships, in our own minds. It was a full day of guided reflection, embodied voice practice, Islamic meditation, and honest conversation in a circle of women who understand exactly what you mean.</p>
+    <p>One room. A return to the voice that was always yours.</p>
   </div>
 </section>
 
 <!-- PROGRAM -->
 <section class="program-section" id="program">
   <div class="program-inner">
-    <span class="section-label" style="text-align:center;display:block;margin-bottom:48px">The Program</span>
+    <span class="section-label" style="text-align:center;display:block;margin-bottom:28px">The Program</span>
+    <details class="fold"><summary>See how the day unfolded</summary>
     <ul class="program-list">
       <li class="program-item is-break">
         <div class="program-dot"></div>
@@ -362,7 +469,7 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
         <div>
           <p class="program-name">Welcome &amp; Introductions</p>
           <p class="program-lead">Rimshah Ahmed</p>
-          <p class="program-desc">Rimshah opens the circle with dua and introduces everyone leading the day. Land, breathe, and meet the women who will hold the space with you today.</p>
+          <p class="program-desc">Rimshah opens the circle with dua and introduces everyone leading the day. Land, breathe, and meet the women who held the space that day.</p>
         </div>
       </li>
       <li class="program-item">
@@ -377,7 +484,7 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
         <div>
           <p class="program-name">The Fitrah Within + Qawlan Sadeedan</p>
           <p class="program-lead">Dr. Farah Islam</p>
-          <p class="program-desc">A grounding in the Islamic concept of fitrah, the nature you were born with before the world shaped you otherwise. We return to the beginning. An introduction to Qawlan Sadeedan, the Quranic practice of truthful, purposeful speech you will carry home.</p>
+          <p class="program-desc">A grounding in the Islamic concept of fitrah, the nature you were born with before the world shaped you otherwise. We return to the beginning. An introduction to Qawlan Sadeedan, the Quranic practice of truthful, purposeful speech you carried home.</p>
         </div>
       </li>
       <li class="program-item">
@@ -415,7 +522,7 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
         <div>
           <p class="program-name">One True Sentence</p>
           <p class="program-lead">Nisha Ravindranath</p>
-          <p class="program-desc">You will speak one honest thing out loud, in a circle of women who are listening. No performance. Just truth.</p>
+          <p class="program-desc">Each woman spoke one honest thing out loud, in a circle of women who were listening. No performance. Just truth.</p>
         </div>
       </li>
       <li class="program-item">
@@ -427,6 +534,7 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
         </div>
       </li>
     </ul>
+    </details>
   </div>
 </section>
 
@@ -434,7 +542,8 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
 <!-- FACILITATORS -->
 <section class="facilitators-section" id="facilitators">
   <div class="facilitators-inner">
-    <span class="section-label" style="display:block;text-align:center;margin-bottom:48px">Your Facilitators</span>
+    <span class="section-label" style="display:block;text-align:center;margin-bottom:28px">Our Facilitators</span>
+    <details class="fold"><summary>Meet the facilitators</summary>
     <div class="fac-grid">
       <div class="fac-card">
         
@@ -473,10 +582,11 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
         <p class="fac-name">Amira Hassan</p>
         <p class="fac-org">Confidence Strategist &amp; Founder of Confident by Design&trade;</p>
         <p class="fac-bio">Amira Hassan is a Confidence Strategist and the founder of Confident by Design&trade;, where she helps capable women move beyond self-doubt and build self-trust. She offers 1:1 coaching for personalized transformation and intensive group coaching through her Confident by Design&trade; program, where professionals learn and grow.</p>
-        <p class="fac-bio">Her focus on self-trust makes her a natural fit for a day about returning to the voice that was always yours. On December 5, she will be hosting the room with us, guiding the day from one session to the next.</p>
+        <p class="fac-bio">Her focus on self-trust makes her a natural fit for a day about returning to the voice that was always yours. On December 5, she hosted the room with us, guiding the day from one session to the next.</p>
       </div>
     </div>
-    </div>
+    </details>
+  </div>
 </section>
 
 <!-- VENUE -->
@@ -493,10 +603,6 @@ footer{background:var(--espresso);border-top:1px solid rgba(255,255,255,0.08);pa
       <div class="venue-cell">
         <p class="venue-cell-label">Time</p>
         <p class="venue-cell-val">9:30 AM to 3:30 PM</p>
-      </div>
-      <div class="venue-cell">
-        <p class="venue-cell-label">Included</p>
-        <p class="venue-cell-val" style="font-size:13px;line-height:1.4">Lunch, Refreshments, a Bracelet Set &amp; a Facial Voucher Raffle</p>
       </div>
     </div>
     <p class="venue-note">My Vitae is a wellness and healing space in Oakville designed for exactly this kind of day. Warm, intentional, and built for community.</p>
